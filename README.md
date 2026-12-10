@@ -22,3 +22,6 @@ IT eriala on kasvav valdkond, nii et selle eriala järele on tulevikus nõudlust
 neist kõige olulisem keeleoskus, sest paljudel töökohtadel tuleb suhelda erinevate inimestega. Õppimist tuleb jätkata ka pärast kooli, et oskused ei vananeks. Loengust jäi kõige rohkem meelde, et iseloom ja suhtlusoskus 
 on töös tähtsad, tehisintellekt võtab tulevikus palju asju üle ning inimeste 
 palgad on väga erinevad. 
+
+VILISTLASTE PÄEVA KOKKUVÕTE 01.12.26
+Vilistlastepäeval käisid meil külas mitmed IT-valdkonnas töötavad vilistlased, kes rääkisid oma õpingutest ja karjääriteest. Nad jagasid, kuidas neil pärast kooli lõpetamist on läinud ja millised olid nende esimesed sammud tööturul. Esinejad tõid välja, et koolis õpitu on tulevases töös kasulik, ning julgustasid õpilasi uusi oskusi pidevalt juurde õppima. Palju ma ei mäleta aga tean, et mõne vilistlase juures on käidud isegi praktikal. Kõigil oli tehtud põhjalikud ja huvitavad esitlused. Päev oli inspireeriv ja andis meile hea ülevaate sellest, milliseid võimalusi IT-valdkond pakub. 
